@@ -34,6 +34,9 @@ logs/
 frontend/dist/
 backend/dist/
 
+# Claude Code
+.claude/
+
 # Terraform
 .terraform/
 *.tfstate
